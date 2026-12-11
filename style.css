@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #1c1c1c;
+    margin: 0;}
+.page {
+    max-width: 950px;
+    padding: 20px;
+    margin: 20px auto;
+    padding: 20px;
+}
+h1 {
+    margin-top: 0;
+}.content {
+    display: flex; /*розташовує поруч*/
+    flex-wrap: wrap; /*якщо немає місця  то внизу*/
+    gap: 25px;
+}
+
+.map-box {
+    max-width: 100%;
+}
+.map-box img {
+    display: block;
+}
+li {
+    margin-bottom: 12px;
+}
+
+.district {
+    border: 1px solid #cecece;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+.district h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+.district:target {
+    border-color: #888;
+}
+
